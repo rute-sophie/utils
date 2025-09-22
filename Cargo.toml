@@ -1,0 +1,12 @@
+[package]
+name = "utils"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.47", features = ["derive"] }
+solana-sdk = "1.18.26"
+bs58 = "0.5.1"
+solana-client = "1.18.26"
+solana-program = "1.18.26"
+borsh = "0.10.3"
